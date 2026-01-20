@@ -28,5 +28,11 @@ go.work.sum
 .env
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea/
+.vscode/
+
+# Project specific
+woosuk_notice.db
+woosuk_notice.db-journal
+woosuk_notice.db-wal
+debug_view.html

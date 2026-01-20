@@ -1,0 +1,18 @@
+# Configuration file
+server:
+  port: 8080
+
+schedule:
+  cron: "0 9-20 * * *" # Every hour from 09:00 to 20:00
+
+targets:
+  - name: "학사공지"
+    url: "https://www.woosuk.ac.kr/main/?menu=170"
+  - name: "일반공지"
+    url: "https://www.woosuk.ac.kr/main/?menu=171"
+
+discord:
+  webhook_url: ""
+
+gemini:
+  api_key: ""
